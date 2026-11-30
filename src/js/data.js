@@ -1,52 +1,52 @@
 /**
  * Every service owns its images – the UI only ever renders the selected service's list.
- * Files live in  src/assets/images/services/<service>/<nn>.webp  (replace in place, or add a line here).
+ * Files live in  src/assets/images/services/<service>/<file>.jpg  (replace in place, or add a line here).
  */
-const img = (service, file, alt) => ({ src: `/assets/images/services/${service}/${file}.webp`, alt });
+const img = (src, alt) => ({ src, alt });
 
 export const SERVICES = {
   makeup: {
     label: 'Makeup',
     images: [
-      img('makeup', '01', 'Soft glam makeup with winged eyeliner and a glossy nude lip'),
-      img('makeup', '02', 'Close-up of a polished makeup look'),
+      img('/assets/images/services/makeup/makeup01.jpg', 'Soft glam makeup with winged eyeliner and a glossy nude lip'),
+      img('/assets/images/services/makeup/makeup02.jpg', 'Close-up of a polished makeup look'),
     ],
   },
   hairstyling: {
     label: 'Hair Styling',
     images: [
-      img('hairstyling', '01', 'Long glossy waves styled by Bella stylists'),
-      img('hairstyling', '02', 'Sleek high ponytail hair styling'),
-      img('hairstyling', '03', 'Soft curled hair styling'),
+      img('/assets/images/services/hairstyling/hairstyling01.jpg', 'Long glossy waves styled by Bella stylists'),
+      img('/assets/images/services/hairstyling/hairstyling02.jpg', 'Sleek high ponytail hair styling'),
+      img('/assets/images/services/hairstyling/hairstyling03.jpg', 'Soft curled hair styling'),
     ],
   },
   chignon: {
     label: 'Chignon',
     images: [
-      img('chignon', '01', 'Elegant chignon updo with a jewelled hair accessory'),
-      img('chignon', '02', 'Romantic low chignon updo'),
+      img('/assets/images/services/shinion/shinion01.jpg', 'Elegant chignon updo with a jewelled hair accessory'),
+      img('/assets/images/services/shinion/shinion02.jpg', 'Romantic low chignon updo'),
     ],
   },
   nails: {
     label: 'Nails',
     images: [
-      img('nails', '01', 'Manicured nails in soft nude tones'),
-      img('nails', '02', 'Elegant nail art with delicate rings'),
+      img('/assets/images/services/nails/nail01.jpg', 'Manicured nails in soft nude tones'),
+      img('/assets/images/services/nails/nail02.jpg', 'Elegant nail art with delicate rings'),
     ],
   },
   eyelash: {
     label: 'Eyelash',
     images: [
-      img('eyelash', '01', 'Defined lashes with winged eyeliner'),
-      img('eyelash', '02', 'Lash extensions with a warm eye makeup look'),
+      img('/assets/images/services/eyelash/eyelash.jpg', 'Defined lashes with winged eyeliner'),
+      img('/assets/images/services/eyelash/eyelash02.jpg', 'Lash extensions with a warm eye makeup look'),
     ],
   },
   haircut: {
     label: 'Haircut',
     images: [
-      img('haircut', '01', 'Textured, wavy bob haircut with caramel highlights'),
-      img('haircut', '02', 'Wavy bob haircut, three-quarter view'),
-      img('haircut', '03', 'Short layered bob haircut'),
+      img('/assets/images/services/haircut/haircut01.jpg', 'Textured, wavy bob haircut with caramel highlights'),
+      img('/assets/images/services/haircut/haircut02.jpg', 'Wavy bob haircut, three-quarter view'),
+      img('/assets/images/services/haircut/haircut03.jpg', 'Short layered bob haircut'),
     ],
   },
 };
