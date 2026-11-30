@@ -1,0 +1,1 @@
+{ "editor.formatOnSave": true, "files.eol": "\n", "search.exclude": { "dist": true, "src/assets/hero/frames": true } }

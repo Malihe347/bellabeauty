@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bella Beauty Salon – Look Good, Feel Beautiful</title>
+<meta name="description" content="Luxury beauty services for your most confident self: makeup, hair styling, nails, eyelash and haircuts. Book your appointment online.">
+<meta name="theme-color" content="#e9d9c9">
+<meta property="og:title" content="Bella Beauty Salon – Look Good, Feel Beautiful"><meta property="og:description" content="Luxury beauty services for your most confident self: makeup, hair styling, nails, eyelash and haircuts. Book your appointment online.">
+<meta property="og:type" content="website"><meta property="og:image" content="%SITE_URL%/assets/images/social-cover.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="preload" as="image" href="/assets/hero/frames/frame-0001.webp" type="image/webp">
+</head>
+<body class="page-home">
+<a class="skip" href="#services">Skip to services</a>
+<header class="site-header">
+  <a class="brand" href="/#top" aria-label="Bella Beauty Salon – home"><span>BELLA</span><small>BEAUTY SALON</small></a>
+  <nav id="site-nav" class="nav" aria-label="Main">
+    <a href="/#top" data-home>Home</a><a href="/#services">Services</a><a href="/#about">About</a>
+    <a href="/#gallery">Gallery</a><a href="/#contact">Contact</a>
+    <a class="btn btn--glass nav__cta" href="/book">Book Appointment <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calendar"/></svg></a>
+  </nav>
+  <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#menu"/></svg></button>
+</header>
+<div class="loader" data-loader aria-live="polite"><div class="brand brand--light"><span>BELLA</span><small>BEAUTY SALON</small></div>
+  <p>Preparing your visit…</p><div class="loader__track"><i data-loader-bar></i></div></div>
+<main>
+<section id="top" class="hero" data-hero aria-label="Welcome to Bella Beauty Salon">
+  <div class="hero__stage">
+    <canvas class="hero__canvas" data-hero-canvas role="img" aria-label="A walk through the entrance of Bella Beauty Salon, moving as you scroll"></canvas>
+    <div class="hero__shade"></div>
+    <div class="hero__content" data-hero-content>
+      <h1>Look Good,<br>Feel Beautiful</h1>
+      <p>Luxury beauty services<br>for your most confident self.</p>
+      <a class="btn btn--glass btn--lg" href="/book"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calendar"/></svg> Book Appointment <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></a>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#mouse"/></svg><span>Scroll Down</span></div>
+  </div>
+</section>
+
+<section id="services" class="services" aria-labelledby="services-h">
+  <h2 id="services-h" class="sr-only">Our services</h2>
+  <div class="services__grid">
+    <div class="service-list" role="tablist" aria-label="Beauty services" aria-orientation="vertical" data-service-list data-reveal></div>
+    <div class="service-stage" id="service-panel" role="tabpanel" data-service-stage data-reveal tabindex="-1">
+      <div class="service-stage__frame" data-tilt="2.5">
+        <img data-main-img src="" alt="" width="1290" height="843" decoding="async">
+        <button type="button" class="round-btn round-btn--l" data-prev aria-label="Previous photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-l"/></svg></button>
+        <button type="button" class="round-btn round-btn--r" data-next aria-label="Next photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></button>
+        <a class="btn btn--glass service-stage__book" data-book-service href="/book">Book <span data-service-title></span> <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></a>
+      </div>
+      <div class="thumbs" data-thumbs></div>
+      <div class="dots" data-dots aria-hidden="true"></div>
+    </div>
+  </div>
+  <ul class="features" data-reveal>
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#diamond"/></svg>Premium Quality</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#lotus"/></svg>Relaxing Atmosphere</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#heart"/></svg>Expert Professionals</li>
+  </ul>
+</section>
+
+<section id="about" class="about" aria-labelledby="about-h" data-reveal>
+  <div class="about__inner"><p class="eyebrow">About Bella</p><h2 id="about-h">A calm place to feel your best</h2>
+    <p>At Bella Beauty Salon every visit is designed around you: premium products, a relaxing atmosphere and expert professionals for makeup, hair styling, nails, eyelashes and haircuts.</p>
+    <a class="btn btn--solid" href="/book">Book Appointment <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></a></div>
+</section>
+
+<section id="gallery" class="gallery" aria-labelledby="gallery-h">
+  <div class="gallery__head" data-reveal><p class="eyebrow">Gallery</p><h2 id="gallery-h">Our work</h2></div>
+  <div class="gallery__grid" data-gallery></div>
+  <dialog class="lightbox" data-lightbox aria-label="Photo viewer">
+    <figure><img alt="" decoding="async"><figcaption></figcaption></figure>
+    <button type="button" class="round-btn lb-close" data-close aria-label="Close"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#close"/></svg></button>
+    <button type="button" class="round-btn round-btn--l" data-lb-prev aria-label="Previous photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-l"/></svg></button>
+    <button type="button" class="round-btn round-btn--r" data-lb-next aria-label="Next photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></button>
+  </dialog>
+</section>
+</main>
+<footer id="contact" class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand"><div class="brand brand--dark"><span>BELLA</span><small>BEAUTY SALON</small></div><p>Beauty is a feeling… <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#heart"/></svg></p></div>
+    <div><h3>Contact Us</h3><ul class="contact">
+      <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#phone"/></svg><a href="tel:+15551234567">+1 (555) 123 4567</a></li>
+      <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#mail"/></svg><a href="mailto:hello@bellasalon.com">hello@bellasalon.com</a></li>
+      <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=123+Beauty+St+Toronto+ON" target="_blank" rel="noopener noreferrer">123 Beauty St, Toronto, ON</a></li></ul></div>
+    <div><h3>Follow Us</h3><ul class="social">
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#instagram"/></svg></a></li>
+      <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#pinterest"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#tiktok"/></svg></a></li>
+      <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#youtube"/></svg></a></li></ul></div>
+    <div><h3>Newsletter</h3><p class="small">Get the latest updates and offers.</p>
+      <form class="newsletter" data-newsletter novalidate>
+        <label class="sr-only" for="nl-email">Your email</label>
+        <input id="nl-email" type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" aria-label="Subscribe"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#send"/></svg></button>
+        <p class="newsletter__msg" data-newsletter-msg role="status"></p></form></div>
+  </div>
+  <div class="footer__bar"><span>© 2026 Bella Beauty Salon. All rights reserved.</span>
+    <span><a href="/legal#privacy">Privacy Policy</a> | <a href="/legal#terms">Terms of Service</a></span></div>
+</footer>
+<script type="module" src="/js/main.js"></script>
+</body></html>

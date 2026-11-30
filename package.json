@@ -1,0 +1,16 @@
+{
+  "name": "bella-beauty-salon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bella Beauty Salon – scroll-driven website with online booking (static site + Vercel serverless API).",
+  "type": "module",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev.mjs --dist",
+    "frames": "node scripts/extract-frames.mjs"
+  }
+}

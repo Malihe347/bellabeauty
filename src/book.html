@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book Your Appointment – Bella Beauty Salon</title>
+<meta name="description" content="Choose a service, pick a date and time, and confirm your appointment at Bella Beauty Salon.">
+<meta name="theme-color" content="#e9d9c9">
+<meta property="og:title" content="Book Your Appointment – Bella Beauty Salon"><meta property="og:description" content="Choose a service, pick a date and time, and confirm your appointment at Bella Beauty Salon.">
+<meta property="og:type" content="website"><meta property="og:image" content="%SITE_URL%/assets/images/social-cover.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="page-book">
+<a class="skip" href="#booking">Skip to booking form</a>
+<header class="site-header">
+  <a class="brand" href="/#top" aria-label="Bella Beauty Salon – home"><span>BELLA</span><small>BEAUTY SALON</small></a>
+  <nav id="site-nav" class="nav" aria-label="Main">
+    <a href="/#top" data-home>Home</a><a href="/#services">Services</a><a href="/#about">About</a>
+    <a href="/#gallery">Gallery</a><a href="/#contact">Contact</a>
+    <a class="btn btn--glass nav__cta" href="/book">Book Appointment <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calendar"/></svg></a>
+  </nav>
+  <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#menu"/></svg></button>
+</header>
+<main class="book">
+  <div class="book__intro"><h1>Book Your Appointment</h1><p>Let us take care of your beauty</p><hr></div>
+  <section id="booking" class="booking-card" data-tilt="1.5" aria-labelledby="bk-h">
+    <h2 id="bk-h" class="sr-only">Booking form</h2>
+    <div data-form-wrap class="booking-card__grid">
+      <div class="booking-card__services" data-field="service">
+        <h3>Select Service</h3>
+        <div class="service-list" role="radiogroup" aria-label="Select service" data-services></div>
+        <p class="field-error" data-error="service" role="alert"></p>
+      </div>
+      <form class="booking-card__form" data-booking-form novalidate>
+        <h3>Select Details</h3>
+        <div class="field" data-field="date"><label for="f-date">Date</label>
+          <div class="control"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calendar"/></svg><input id="f-date" type="date" name="date" placeholder="Select Date" required></div>
+          <p class="field-error" data-error="date"></p></div>
+        <div class="field" data-field="time"><label for="f-time">Time</label>
+          <div class="control"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#clock"/></svg><select id="f-time" name="time" required></select></div>
+          <p class="field-error" data-error="time"></p></div>
+        <div class="field" data-field="name"><label for="f-name">Your Name</label>
+          <div class="control"><input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" maxlength="60" required></div>
+          <p class="field-error" data-error="name"></p></div>
+        <div class="field" data-field="phone"><label for="f-phone">Phone Number</label>
+          <div class="control control--lead"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#phone"/></svg><input id="f-phone" type="tel" name="phone" placeholder="Your Phone Number" autocomplete="tel" inputmode="tel" maxlength="20" required></div>
+          <p class="field-error" data-error="phone"></p></div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--solid btn--block" type="submit" data-submit><span>Confirm Booking</span><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></button>
+        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="confirmation" data-confirmation hidden tabindex="-1" role="status">
+      <div class="confirmation__tick"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#check"/></svg></div>
+      <h2>Booking confirmed</h2>
+      <p>Thank you, we look forward to seeing you. Your reference is <strong data-c-ref></strong>.</p>
+      <dl><dt>Service</dt><dd data-c-service></dd><dt>When</dt><dd data-c-when></dd><dt>Name</dt><dd data-c-name></dd><dt>Phone</dt><dd data-c-phone></dd></dl>
+      <div class="confirmation__actions"><a class="btn btn--solid" href="/">Back to home</a><button class="btn btn--ghost" type="button" data-new-booking>Make another booking</button></div>
+    </div>
+  </section>
+  <ul class="perks">
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#shield"/></svg><div><strong>Instant Confirmation</strong><span>Receive your booking details</span></div></li>
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#alarm"/></svg><div><strong>Flexible Schedule</strong><span>Choose your preferred time</span></div></li>
+    <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#sparkle"/></svg><div><strong>Professional Care</strong><span>Experience the best service</span></div></li>
+  </ul>
+</main>
+<footer id="contact" class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand"><div class="brand brand--dark"><span>BELLA</span><small>BEAUTY SALON</small></div><p>Beauty is a feeling… <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#heart"/></svg></p></div>
+    <div><h3>Contact Us</h3><ul class="contact">
+      <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#phone"/></svg><a href="tel:+15551234567">+1 (555) 123 4567</a></li>
+      <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#mail"/></svg><a href="mailto:hello@bellasalon.com">hello@bellasalon.com</a></li>
+      <li><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=123+Beauty+St+Toronto+ON" target="_blank" rel="noopener noreferrer">123 Beauty St, Toronto, ON</a></li></ul></div>
+    <div><h3>Follow Us</h3><ul class="social">
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#instagram"/></svg></a></li>
+      <li><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#pinterest"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#tiktok"/></svg></a></li>
+      <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#youtube"/></svg></a></li></ul></div>
+    <div><h3>Newsletter</h3><p class="small">Get the latest updates and offers.</p>
+      <form class="newsletter" data-newsletter novalidate>
+        <label class="sr-only" for="nl-email">Your email</label>
+        <input id="nl-email" type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" aria-label="Subscribe"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#send"/></svg></button>
+        <p class="newsletter__msg" data-newsletter-msg role="status"></p></form></div>
+  </div>
+  <div class="footer__bar"><span>© 2026 Bella Beauty Salon. All rights reserved.</span>
+    <span><a href="/legal#privacy">Privacy Policy</a> | <a href="/legal#terms">Terms of Service</a></span></div>
+</footer>
+<script type="module" src="/js/booking.js"></script>
+</body></html>
