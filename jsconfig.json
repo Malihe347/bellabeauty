@@ -1,2 +1,10 @@
-{ "compilerOptions": { "target": "ES2022", "module": "ESNext", "moduleResolution": "Bundler", "checkJs": false, "baseUrl": "." },
-  "include": ["src/js", "scripts", "api"] }
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "checkJs": false
+  },
+  
+  "include": ["src/js", "scripts", "api"]
+}
