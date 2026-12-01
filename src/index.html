@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+  // Always open at the very top (Hero section).
+  // Prevent the browser from restoring a previous scroll position on reload /
+  // back/forward navigation, and force the initial scroll position to 0 so the
+  // Hero section and its scroll-driven video always start from the first frame.
+  (function () {
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+    function goTop() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+    goTop();
+    window.addEventListener('load', goTop, { once: true });
+  })();
+</script>
 <title>Bella Beauty Salon – Look Good, Feel Beautiful</title>
 <meta name="description" content="Luxury beauty services for your most confident self: makeup, hair styling, nails, eyelash and haircuts. Book your appointment online.">
 <meta name="theme-color" content="#e9d9c9">
