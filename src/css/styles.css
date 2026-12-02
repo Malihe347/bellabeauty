@@ -58,13 +58,6 @@ p{margin:0}
 .menu-btn{display:none;width:44px;height:44px;border-radius:50%;place-items:center;border:1px solid currentColor}
 .menu-btn .icon{margin:auto}
 
-/* ===== Loader ===== */
-.loader{position:fixed;inset:0;z-index:250;display:grid;place-content:center;justify-items:center;gap:18px;background:linear-gradient(160deg,#6b4f3a,#3f2d21);color:#fff;transition:opacity .8s,visibility .8s}
-.loader.is-done{opacity:0;visibility:hidden}
-.loader p{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;opacity:.8}
-.loader__track{width:min(260px,60vw);height:2px;background:rgba(255,255,255,.2);overflow:hidden;border-radius:2px}
-.loader__track i{display:block;height:100%;background:#e6c79c;transform:scaleX(0);transform-origin:left;transition:transform .2s linear}
-
 /* ===== Hero (scroll-scrubbed film) ===== */
 .hero{position:relative;height:520vh;height:520svh;--p:0}
 .hero__stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#d9c2a8 url("/assets/hero/frames/frame-0001.webp") center/cover no-repeat}

@@ -22,9 +22,11 @@
 <meta property="og:type" content="website"><meta property="og:image" content="%SITE_URL%/assets/images/social-cover.webp">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap"></noscript>
+<link rel="modulepreload" href="/js/main.js">
 <link rel="stylesheet" href="/css/styles.css">
-<link rel="preload" as="image" href="/assets/hero/frames/frame-0001.webp" type="image/webp">
+<link rel="preload" as="image" fetchpriority="high" href="/assets/hero/frames/frame-0001.webp" type="image/webp">
 </head>
 <body class="page-home">
 <a class="skip" href="#services">Skip to services</a>
@@ -37,8 +39,6 @@
   </nav>
   <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#menu"/></svg></button>
 </header>
-<div class="loader" data-loader aria-live="polite"><div class="brand brand--light"><span>BELLA</span><small>BEAUTY SALON</small></div>
-  <p>Preparing your visit…</p><div class="loader__track"><i data-loader-bar></i></div></div>
 <main>
 <section id="top" class="hero" data-hero aria-label="Welcome to Bella Beauty Salon">
   <div class="hero__stage">
@@ -59,7 +59,7 @@
     <div class="service-list" role="tablist" aria-label="Beauty services" aria-orientation="vertical" data-service-list data-reveal></div>
     <div class="service-stage" id="service-panel" role="tabpanel" data-service-stage data-reveal tabindex="-1">
       <div class="service-stage__frame" data-tilt="2.5">
-        <img data-main-img src="" alt="" width="1290" height="843" decoding="async">
+        <img data-main-img src="" alt="" width="1290" height="843" loading="lazy" decoding="async">
         <button type="button" class="round-btn round-btn--l" data-prev aria-label="Previous photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-l"/></svg></button>
         <button type="button" class="round-btn round-btn--r" data-next aria-label="Next photo"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></button>
         <a class="btn btn--glass service-stage__book" data-book-service href="/book">Book <span data-service-title></span> <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chev-r"/></svg></a>
